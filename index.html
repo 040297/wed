@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>甜甜蛋糕 Mellow Cake ｜ 官方網站</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 頂部導覽列 Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">甜甜蛋糕 <span>Mellow Cake</span></a>
+      
+      <!-- 手機端漢堡選單按鈕 -->
+      <button class="hamburger" id="hamburger" aria-label="切換選單">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu">
+        <a href="#about">靈魂故事</a>
+        <a href="#desserts">每日手作甜點</a>
+        <a href="#policy">內用須知 & FAQ</a>
+        <a href="#contact">門市指引</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta btn-order-trigger">預訂生日蛋糕</a>
+    </div>
+  </header>
+
+  <!-- Hero 主視覺區塊 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Handcrafted with Love</span>
+        <h1>用一份柔和的香甜，<br>撫平忙碌日常。</h1>
+        <p class="hero-sub">嚴選優質食材，每日新鮮手作。專為附近居民與學生打造的溫暖角落，讓細緻綿密的蛋糕與香醇咖啡，陪伴你度過放鬆的甜蜜時光。</p>
+        <div class="hero-actions">
+          <a href="#desserts" class="btn btn-primary">探索今日手作甜點</a>
+          <a href="#contact" class="btn btn-outline btn-order-trigger">預訂生日驚喜蛋糕</a>
+        </div>
+      </div>
+      <div class="hero-image-box">
+        <img src="hero_banner.png" alt="甜甜蛋糕 Mellow Cake 溫馨門市與甜點" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- 數據化品質承諾卡片 -->
+  <section class="commitments container">
+    <div class="commitment-card">
+      <div class="icon">🍰</div>
+      <h3>100% 每日新鮮手作</h3>
+      <p>堅持當日備料烘烤，從鮮奶油打發到蛋糕體出爐，確保每一口都是頂級新鮮風味。</p>
+    </div>
+    <div class="commitment-card">
+      <div class="icon">🌿</div>
+      <h3>0% 無過度人工添加</h3>
+      <p>嚴選天然麵粉與優質乳源，拒絕化學色素與防腐劑，給身體最無負擔的甜美滋味。</p>
+    </div>
+    <div class="commitment-card">
+      <div class="icon">☕</div>
+      <h3>90 分鐘專屬舒適空間</h3>
+      <p>提供安靜整潔的內用環境與溫馨氛圍，是課後休息、社區鄰裡聚會的沉澱首選。</p>
+    </div>
+  </section>
+
+  <!-- 招牌精選甜點 -->
+  <section id="desserts" class="menu-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>招牌精選甜點</h2>
+        <p>嚴選新鮮食材，用心疊加層層細緻口感</p>
+      </div>
+      <div class="menu-grid">
+        <!-- 甜點卡片 1 -->
+        <div class="menu-card">
+          <div class="card-img-box">
+            <img src="strawberry_cake.png" alt="草莓鮮奶油蛋糕" class="card-img">
+            <span class="card-tag">人氣首選</span>
+          </div>
+          <div class="card-body">
+            <h3>草莓鮮奶油蛋糕</h3>
+            <span class="usp">冬日與春季最奢華的甜美邂逅</span>
+            <p>嚴選大顆新鮮草莓，搭配輕盈如雪花般細緻的鮮奶油，口感綿密不甜膩，每一口都能吃到果香與奶香的完美平衡。</p>
+            <div class="card-footer">
+              <span class="price">$180 <small>/ 切片</small></span>
+              <a href="#contact" class="btn btn-sm">門市品嚐</a>
+            </div>
+          </div>
+        </div>
+        <!-- 甜點卡片 2 -->
+        <div class="menu-card">
+          <div class="card-img-box">
+            <img src="lemon_cheesecake.png" alt="檸檬乳酪蛋糕" class="card-img">
+            <span class="card-tag">清爽推薦</span>
+          </div>
+          <div class="card-body">
+            <h3>檸檬乳酪蛋糕</h3>
+            <span class="usp">酸甜交織的清爽重乳酪首選</span>
+            <p>採用新鮮黃檸檬汁與濃郁乳酪完美融合，底層搭配香脆手工餅乾底，入口滑順、酸甜迷人。</p>
+            <div class="card-footer">
+              <span class="price">$160 <small>/ 切片</small></span>
+              <a href="#contact" class="btn btn-sm">門市品嚐</a>
+            </div>
+          </div>
+        </div>
+        <!-- 甜點卡片 3 -->
+        <div class="menu-card">
+          <div class="card-img-box">
+            <img src="birthday_cake.png" alt="6吋專屬生日蛋糕" class="card-img">
+            <span class="card-tag highlight">慶生預訂</span>
+          </div>
+          <div class="card-body">
+            <h3>6吋專屬生日蛋糕</h3>
+            <span class="usp">歡聚時刻最溫暖的甜蜜祝福</span>
+            <p>專為慶生與節慶打造的經典尺寸，提前 3–5 天預訂尊享壽星專屬折扣與集點驚喜。</p>
+            <div class="card-footer">
+              <span class="price">$680 <small>/ 個</small></span>
+              <button class="btn btn-sm btn-primary btn-order-trigger">立即預訂</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事區塊 -->
+  <section id="about" class="about-section">
+    <div class="container about-content">
+      <h2>關於 Mellow Cake，一份關於溫暖的甜蜜承諾</h2>
+      <p class="quote">「Mellow，代表著柔和、溫暖與放鬆；Cake，則是傳遞幸福最直接的載體。」</p>
+      <p>在節奏緊湊的日常裡，我們常因為忙碌而忘了留給自己喘息的時間。甜甜蛋糕 Mellow Cake 的成立，源於一個簡單而堅定的信念：希望能為生活在周邊的居民與學生，蓋一座可以隨時卸下疲憊的甜蜜避風港。</p>
+    </div>
+  </section>
+
+  <!-- 內用須知與 FAQ 區塊 -->
+  <section id="policy" class="faq-section container">
+    <div class="section-title">
+      <h2>內用須知與常見問題 FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>Q1：如何預訂 6吋生日蛋糕？有提供外送服務嗎？</h4>
+          <span class="faq-toggle-icon"></span>
+        </div>
+        <div class="faq-answer">
+          <p>因為我們的蛋糕皆為每日新鮮手作，6吋生日蛋糕請提前 <strong>3–5 天</strong> 透過門市電話（04-1234-5678）或官方 Instagram（@mellowcake）私訊預訂。目前以現場自取為主。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>Q2：請問有壽星優惠或集點活動嗎？</h4>
+          <span class="faq-toggle-icon"></span>
+        </div>
+        <div class="faq-answer">
+          <p>有的！凡<strong>當月壽星</strong>來店消費或預訂生日蛋糕，出示身分證件即享壽星專屬折扣！平時消費還可累積門市點數兌換甜點。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>Q3：店內最低消費與時間限制是多少？</h4>
+          <span class="faq-toggle-icon"></span>
+        </div>
+        <div class="faq-answer">
+          <p>每人內用最低消費為<strong>一份飲品或甜點</strong>，客滿時內用限時 <strong>90 分鐘</strong>。店內保持安靜整潔，期待給您最舒適的放鬆空間。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 門市資訊與 Google 地圖 Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <h3>甜甜蛋糕 Mellow Cake</h3>
+        <p class="footer-slogan">用一份柔和的香甜，撫平忙碌日常。</p>
+        <p>📍 <strong>地址：</strong>台中市西區公益路100號</p>
+        <p>🚌 <strong>交通：</strong>搭公車至「公益路口」站，下車步行 5 分鐘</p>
+        <p>📞 <strong>電話：</strong>04-1234-5678</p>
+        <p>⏰ <strong>營業時間：</strong>週二至週日 10:00–19:00（週一固定公休）</p>
+        <p>📸 <strong>Instagram：</strong>@mellowcake</p>
+      </div>
+
+      <!-- Google 地圖區塊 -->
+      <div class="map-container">
+        <iframe 
+          src="https://maps.google.com/maps?q=Taichung&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>© 2026 Mellow Cake Co., Ltd. All Rights Reserved. 本網站已導入 SSL 伺服器安全加密憑證。</p>
+    </div>
+  </footer>
+
+  <!-- 生日蛋糕預訂彈窗 Modal -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <h3>🎂 預訂 6吋生日蛋糕</h3>
+      <p>甜甜蛋糕每日限量新鮮手作，請提前 <strong>3–5 天</strong> 預訂。</p>
+      <div class="modal-contact-box">
+        <a href="tel:0412345678" class="btn btn-primary modal-btn">📞 致電門市 04-1234-5678</a>
+        <a href="#" class="btn btn-outline modal-btn">📸 Instagram 私訊預訂</a>
+      </div>
+      <small class="modal-tip">💡 當月壽星預訂請主動告知，享專屬壽星驚喜折扣！</small>
+    </div>
+  </div>
+
+  <!-- 手機端專屬固定快捷列 -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:0412345678" class="bottom-bar-item">
+      <span class="icon">📞</span>
+      <span>門市電話</span>
+    </a>
+    <a href="#contact" class="bottom-bar-item">
+      <span class="icon">🗺️</span>
+      <span>地圖導航</span>
+    </a>
+    <a href="#" class="bottom-bar-item highlight btn-order-trigger">
+      <span class="icon">🎂</span>
+      <span>預訂蛋糕</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
